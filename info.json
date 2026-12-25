@@ -1,0 +1,187 @@
+{
+ "top": [
+  [
+   "Corn: northern blight",
+   "Corn: gray leaf spot",
+   8.8
+  ],
+  [
+   "Potato: healthy",
+   "Raspberry: healthy",
+   6.2
+  ],
+  [
+   "Tomato: late blight",
+   "Potato: late blight",
+   5.9
+  ],
+  [
+   "Pepper: bacterial spot",
+   "Tomato: septoria leaf spot",
+   5.7
+  ],
+  [
+   "Tomato: early blight",
+   "Tomato: bacterial spot",
+   5.0
+  ],
+  [
+   "Tomato: spider mites",
+   "Tomato: target spot",
+   5.0
+  ],
+  [
+   "Pepper: healthy",
+   "Raspberry: healthy",
+   4.8
+  ],
+  [
+   "Tomato: early blight",
+   "Tomato: target spot",
+   4.8
+  ]
+ ],
+ "f1": {
+  "Potato: healthy": 67.6,
+  "Tomato: early blight": 79.5,
+  "Grape: healthy": 84.1,
+  "Raspberry: healthy": 86.3,
+  "Potato: late blight": 86.9,
+  "Corn: gray leaf spot": 87.5,
+  "Tomato: septoria leaf spot": 87.7,
+  "Tomato: bacterial spot": 88.6,
+  "Pepper: healthy": 88.8,
+  "Tomato: target spot": 89.2,
+  "Tomato: late blight": 89.3,
+  "Apple: apple scab": 89.3,
+  "Tomato: spider mites": 91.0,
+  "Cherry: powdery mildew": 92.0,
+  "Apple: black rot": 92.1,
+  "Grape: black rot": 92.2,
+  "Apple: healthy": 92.7,
+  "Peach: healthy": 92.8,
+  "Corn: northern blight": 93.4,
+  "Strawberry: healthy": 93.6,
+  "Peach: bacterial spot": 93.8,
+  "Tomato: mosaic virus": 93.9,
+  "Pepper: bacterial spot": 93.9,
+  "Tomato: leaf mold": 94.0,
+  "Apple: cedar apple rust": 94.1,
+  "Soybean: healthy": 94.9,
+  "Grape: leaf blight": 95.6,
+  "Cherry: healthy": 96.3,
+  "Grape: esca": 96.6,
+  "Blueberry: healthy": 96.7,
+  "Potato: early blight": 97.1,
+  "Strawberry: leaf scorch": 97.3,
+  "Tomato: yellow leaf curl": 97.4,
+  "Corn: common rust": 98.8,
+  "Squash: powdery mildew": 99.1,
+  "Orange: huanglongbing": 99.1,
+  "Tomato: healthy": 99.2,
+  "Corn: healthy": 99.6
+ },
+ "n95": 12,
+ "n90": 26,
+ "samecrop": 35.98790322580645,
+ "crop": [
+  [
+   "Apple",
+   4,
+   639,
+   93.47939488784559,
+   92.07187851922905
+  ],
+  [
+   "Blueberry",
+   1,
+   301,
+   98.78183831672204,
+   96.69480388464468
+  ],
+  [
+   "Cherry",
+   2,
+   393,
+   94.48685326547923,
+   94.17441570679273
+  ],
+  [
+   "Corn",
+   4,
+   773,
+   96.3777490297542,
+   94.8504930872472
+  ],
+  [
+   "Grape",
+   4,
+   817,
+   96.65442676458588,
+   92.11958560824853
+  ],
+  [
+   "Orange",
+   1,
+   1115,
+   99.07324364723468,
+   99.11759638207941
+  ],
+  [
+   "Peach",
+   2,
+   539,
+   91.28014842300557,
+   93.31030743646693
+  ],
+  [
+   "Pepper",
+   2,
+   506,
+   88.66930171277998,
+   91.34167421001732
+  ],
+  [
+   "Potato",
+   3,
+   432,
+   94.1358024691358,
+   83.84622700603968
+  ],
+  [
+   "Raspberry",
+   1,
+   77,
+   100.0,
+   86.32634095556638
+  ],
+  [
+   "Soybean",
+   1,
+   1019,
+   91.85475956820412,
+   94.92414100847837
+  ],
+  [
+   "Squash",
+   1,
+   367,
+   99.1825613079019,
+   99.09259828652183
+  ],
+  [
+   "Strawberry",
+   2,
+   316,
+   97.67932489451478,
+   95.43332375828781
+  ],
+  [
+   "Tomato",
+   10,
+   3643,
+   91.60947936682221,
+   90.97119439144241
+  ]
+ ]
+}
